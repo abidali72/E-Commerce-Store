@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | LUXE Premium eCommerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/assets/css/global.css">
+    <link rel="stylesheet" href="/src/assets/css/home.css">
+    <link rel="stylesheet" href="/src/assets/css/checkout.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="checkout-header">
+        <a href="/" class="logo">
+            <span class="logo-icon">💎</span>
+            <span class="logo-text">LUXE</span>
+        </a>
+        <div class="checkout-steps">
+            <div class="step active">
+                <span class="step-number">1</span>
+                <span class="step-label">Information</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step">
+                <span class="step-number">2</span>
+                <span class="step-label">Shipping</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step">
+                <span class="step-number">3</span>
+                <span class="step-label">Payment</span>
+            </div>
+        </div>
+        <div class="secure-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Secure Checkout</span>
+        </div>
+    </header>
+
+    <!-- Checkout Content -->
+    <main class="checkout-main">
+        <div class="checkout-container">
+            <!-- Checkout Form -->
+            <div class="checkout-form-section">
+                <form id="checkoutForm">
+                    <!-- Contact Information -->
+                    <div class="form-section">
+                        <h2>Contact Information</h2>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <span class="checkmark"></span>
+                            <span>Send me news and offers</span>
+                        </label>
+                    </div>
+
+                    <!-- Shipping Address -->
+                    <div class="form-section">
+                        <h2>Shipping Address</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" name="address" placeholder="Street address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address2">Apartment, suite, etc. (optional)</label>
+                            <input type="text" id="address2" name="address2">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State</label>
+                                <select id="state" name="state" required>
+                                    <option value="">Select state</option>
+                                    <option value="NY">New York</option>
+                                    <option value="CA">California</option>
+                                    <option value="TX">Texas</option>
+                                    <option value="FL">Florida</option>
+                                    <option value="IL">Illinois</option>
+                                    <option value="PA">Pennsylvania</option>
+                                    <option value="OH">Ohio</option>
+                                    <option value="GA">Georgia</option>
+                                    <option value="NC">North Carolina</option>
+                                    <option value="MI">Michigan</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="zip">ZIP Code</label>
+                                <input type="text" id="zip" name="zip" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Method -->
+                    <div class="form-section">
+                        <h2>Shipping Method</h2>
+                        <div class="shipping-options">
+                            <label class="shipping-option">
+                                <input type="radio" name="shipping" value="standard" checked>
+                                <div class="option-content">
+                                    <div class="option-info">
+                                        <span class="option-name">Standard Shipping</span>
+                                        <span class="option-time">5-7 business days</span>
+                                    </div>
+                                    <span class="option-price">Free</span>
+                                </div>
+                            </label>
+                            <label class="shipping-option">
+                                <input type="radio" name="shipping" value="express">
+                                <div class="option-content">
+                                    <div class="option-info">
+                                        <span class="option-name">Express Shipping</span>
+                                        <span class="option-time">2-3 business days</span>
+                                    </div>
+                                    <span class="option-price">$15.00</span>
+                                </div>
+                            </label>
+                            <label class="shipping-option">
+                                <input type="radio" name="shipping" value="overnight">
+                                <div class="option-content">
+                                    <div class="option-info">
+                                        <span class="option-name">Overnight Shipping</span>
+                                        <span class="option-time">Next business day</span>
+                                    </div>
+                                    <span class="option-price">$30.00</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Payment -->
+                    <div class="form-section">
+                        <h2>Payment</h2>
+                        <div class="payment-methods">
+                            <div class="payment-method active">
+                                <div class="method-header">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                                        <line x1="1" y1="10" x2="23" y2="10"></line>
+                                    </svg>
+                                    <span>Credit Card</span>
+                                </div>
+                            </div>
+                            <div class="payment-method">
+                                <div class="method-header">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                    </svg>
+                                    <span>PayPal</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card-form" id="cardForm">
+                            <div class="form-group">
+                                <label for="cardNumber">Card Number</label>
+                                <div class="card-input-wrapper">
+                                    <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                                    <div class="card-icons">
+                                        <span class="card-icon visa">VISA</span>
+                                        <span class="card-icon mc">MC</span>
+                                        <span class="card-icon amex">AMEX</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry">Expiration Date</label>
+                                    <input type="text" id="expiry" name="expiry" placeholder="MM / YY" maxlength="7" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">Security Code</label>
+                                    <input type="text" id="cvv" name="cvv" placeholder="CVV" maxlength="4" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cardName">Name on Card</label>
+                                <input type="text" id="cardName" name="cardName" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full submit-btn">
+                        <span>Complete Order</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-items" id="summaryItems">
+                    <!-- Items loaded dynamically -->
+                </div>
+                <div class="summary-totals">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="summarySubtotal">$0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="summaryShipping">Free</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax</span>
+                        <span id="summaryTax">$0</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="summaryTotal">$0</span>
+                    </div>
+                </div>
+                <div class="promo-code">
+                    <input type="text" placeholder="Promo code">
+                    <button type="button" class="btn btn-outline">Apply</button>
+                </div>
+                <div class="summary-features">
+                    <div class="feature">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                        <span>Secure 256-bit SSL encryption</span>
+                    </div>
+                    <div class="feature">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <span>Buyer protection guarantee</span>
+                    </div>
+                    <div class="feature">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                            <rect x="2" y="7" width="20" height="5"></rect>
+                            <line x1="12" y1="22" x2="12" y2="7"></line>
+                        </svg>
+                        <span>Free returns within 30 days</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Order Confirmation Modal -->
+    <div class="confirmation-modal" id="confirmationModal">
+        <div class="confirmation-content">
+            <div class="confirmation-icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+            </div>
+            <h2>Order Confirmed!</h2>
+            <p>Thank you for your purchase. Your order #<span id="orderNumber"></span> has been placed successfully.</p>
+            <p class="confirmation-email">A confirmation email has been sent to <span id="confirmationEmail"></span></p>
+            <div class="confirmation-actions">
+                <a href="/" class="btn btn-primary">Continue Shopping</a>
+                <button class="btn btn-outline" onclick="window.print()">Print Receipt</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/src/assets/js/app.js"></script>
+    <script>
+        // Load cart from localStorage and display in summary
+        function loadOrderSummary() {
+            const cart = JSON.parse(localStorage.getItem('luxeCart') || '[]');
+            const summaryItems = document.getElementById('summaryItems');
+            const summarySubtotal = document.getElementById('summarySubtotal');
+            const summaryTax = document.getElementById('summaryTax');
+            const summaryTotal = document.getElementById('summaryTotal');
+
+            if (cart.length === 0) {
+                window.location.href = '/shop.html';
+                return;
+            }
+
+            let subtotal = 0;
+            summaryItems.innerHTML = cart.map(item => {
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+                return `
+                    <div class="summary-item">
+                        <div class="item-image">
+                            <img src="${item.image}" alt="${item.name}">
+                            <span class="item-qty">${item.quantity}</span>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-name">${item.name}</span>
+                            <span class="item-price">$${item.price}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const tax = subtotal * 0.08;
+            const total = subtotal + tax;
+
+            summarySubtotal.textContent = `$${subtotal.toFixed(2)}`;
+            summaryTax.textContent = `$${tax.toFixed(2)}`;
+            summaryTotal.textContent = `$${total.toFixed(2)}`;
+        }
+
+        // Format card number
+        document.getElementById('cardNumber').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\s/g, '').replace(/\D/g, '');
+            let formatted = value.match(/.{1,4}/g)?.join(' ') || value;
+            e.target.value = formatted;
+        });
+
+        // Format expiry date
+        document.getElementById('expiry').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.substring(0, 2) + ' / ' + value.substring(2, 4);
+            }
+            e.target.value = value;
+        });
+
+        // Handle form submission
+        document.getElementById('checkoutForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Generate order number
+            const orderNumber = 'LX-' + Math.random().toString(36).substring(2, 8).toUpperCase();
+            document.getElementById('orderNumber').textContent = orderNumber;
+            document.getElementById('confirmationEmail').textContent = document.getElementById('email').value;
+
+            // Clear cart
+            localStorage.removeItem('luxeCart');
+
+            // Show confirmation
+            document.getElementById('confirmationModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Shipping method change
+        document.querySelectorAll('input[name="shipping"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const shippingCost = {
+                    'standard': 0,
+                    'express': 15,
+                    'overnight': 30
+                };
+                const cost = shippingCost[this.value];
+                document.getElementById('summaryShipping').textContent = cost === 0 ? 'Free' : `$${cost.toFixed(2)}`;
+
+                const cart = JSON.parse(localStorage.getItem('luxeCart') || '[]');
+                let subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                const tax = subtotal * 0.08;
+                const total = subtotal + cost + tax;
+                document.getElementById('summaryTotal').textContent = `$${total.toFixed(2)}`;
+            });
+        });
+
+        // Initialize
+        loadOrderSummary();
+    </script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | LUXE Premium eCommerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/assets/css/global.css">
+    <link rel="stylesheet" href="/src/assets/css/home.css">
+    <link rel="stylesheet" href="/src/assets/css/pages.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="/" class="logo">
+                <span class="logo-icon">💎</span>
+                <span class="logo-text">LUXE</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/" class="nav-link">Home</a></li>
+                <li><a href="/shop.html" class="nav-link">Shop</a></li>
+                <li><a href="/collections.html" class="nav-link active">Collections</a></li>
+                <li><a href="/about.html" class="nav-link">About</a></li>
+                <li><a href="/contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-btn" id="searchBtn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                </button>
+                <button class="nav-btn cart-btn" id="cartBtn" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="8" cy="21" r="1"></circle>
+                        <circle cx="19" cy="21" r="1"></circle>
+                        <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Collections</h1>
+            <p class="page-subtitle">Curated categories of premium products</p>
+        </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <section class="collections-section">
+        <div class="container">
+            <div class="collections-grid">
+                <a href="/shop.html" class="collection-card large">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=600&fit=crop" alt="Electronics Collection">
+                    </div>
+                    <div class="collection-overlay">
+                        <span class="collection-count">156 Products</span>
+                        <h2 class="collection-name">Electronics</h2>
+                        <p class="collection-desc">Cutting-edge technology and gadgets</p>
+                        <span class="collection-link">Shop Now →</span>
+                    </div>
+                </a>
+
+                <a href="/shop.html" class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=600&fit=crop" alt="Fashion Collection">
+                    </div>
+                    <div class="collection-overlay">
+                        <span class="collection-count">243 Products</span>
+                        <h2 class="collection-name">Fashion</h2>
+                        <p class="collection-desc">Luxury apparel and accessories</p>
+                        <span class="collection-link">Shop Now →</span>
+                    </div>
+                </a>
+
+                <a href="/shop.html" class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop" alt="Accessories Collection">
+                    </div>
+                    <div class="collection-overlay">
+                        <span class="collection-count">89 Products</span>
+                        <h2 class="collection-name">Accessories</h2>
+                        <p class="collection-desc">Premium watches, bags, and more</p>
+                        <span class="collection-link">Shop Now →</span>
+                    </div>
+                </a>
+
+                <a href="/shop.html" class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=600&h=600&fit=crop" alt="Home Collection">
+                    </div>
+                    <div class="collection-overlay">
+                        <span class="collection-count">67 Products</span>
+                        <h2 class="collection-name">Home & Living</h2>
+                        <p class="collection-desc">Elevate your living space</p>
+                        <span class="collection-link">Shop Now →</span>
+                    </div>
+                </a>
+
+                <a href="/shop.html" class="collection-card large">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop" alt="Sports Collection">
+                    </div>
+                    <div class="collection-overlay">
+                        <span class="collection-count">124 Products</span>
+                        <h2 class="collection-name">Sports & Fitness</h2>
+                        <p class="collection-desc">Performance gear for athletes</p>
+                        <span class="collection-link">Shop Now →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <span class="logo-icon">💎</span>
+                        <span class="logo-text">LUXE</span>
+                    </a>
+                    <p class="footer-description">Premium 3D eCommerce experience. Elevate your shopping with immersive visuals and luxury products.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/shop.html">Shop All</a></li>
+                        <li><a href="/collections.html">Collections</a></li>
+                        <li><a href="/about.html">About Us</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>support@luxe.com</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>123 Luxury Ave, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUXE. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>We Accept:</span>
+                    <div class="payment-icons"><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart" aria-label="Close cart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="empty-cart">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+                <p>Your cart is empty</p>
+                <a href="/shop.html" class="btn btn-primary">Start Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">$0</span></div>
+            <a href="/checkout.html" class="btn btn-primary btn-full">Checkout</a>
+            <p class="cart-note">Taxes and shipping calculated at checkout</p>
+        </div>
+    </aside>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="/src/assets/js/app.js"></script>
+</body>
+</html>
